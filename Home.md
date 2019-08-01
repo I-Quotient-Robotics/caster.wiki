@@ -108,3 +108,26 @@ Caster可以使用手柄进行遥控，具体的按键功能请参考**手柄按
    ```
 
 4. 在Rviz中，设定机器人的初始坐标
+
+## 自动充电功能
+
+1. 参考**定位导航功能**，启动Caster的定位导航功能，并正确设置Caster在地图中的位置
+
+2. 参考《自动充电功能原理和配置》](auto_dock_zh.md)，完成对充电桩位置的设定
+
+3. 使用SSH登录Caster-PC，运行如下指令，启动自动充电功能
+
+   ```bash
+   roslaunch caster_app caster_app.launch
+   ```
+
+4. 按下手柄的`START`按键，Caster开始执行自动充电程序
+
+5. 充电完成后，按下手柄的`BACK`按键，Caster从充电桩中推出
+
+**注意：在Caster位于充电桩内时，勿使用导航功能，以免损坏Caster的受电模块。要使用导航功能，请确保Caster正确从充电桩中推出**
+
+## 手柄按键定义
+
+<p align="center"><img src="image/joystick_info.png" width="60%" /></p>
+
