@@ -1,5 +1,3 @@
-- [Home](Home)
-
 ## Manual
 - [Index](Index)
 
