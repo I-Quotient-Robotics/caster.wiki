@@ -1,6 +1,5 @@
-# Caster Wiki
 Welcome to Caster robot wiki!
 
-[Engilish]()
+[中文](使用指南)
 
-[中文](zh_home)
+[Engilish](CasterWiki)
